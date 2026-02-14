@@ -1,0 +1,159 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: rgb(208, 242, 255);
+}
+
+.container {
+  width: 35rem;
+  height: 25rem;
+  display: flex;
+  border-radius: 20px;
+  background-color: white;
+  overflow: hidden;
+}
+
+.result {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 2.25rem;
+  background: linear-gradient(to bottom, hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+  color: white;
+  text-align: center;
+}
+
+#your-result {
+  font-size: 1.2rem;
+  opacity: 0.85;
+}
+
+.circle-container {
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, hsla(256, 72%, 46%, 1), hsla(241, 72%, 46%, 0.6));
+}
+
+#total-score {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.circle-container span:last-child {
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+#great {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.feedback {
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+.summary {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  color: hsl(224, 30%, 27%);
+}
+
+.summary-text {
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.summary-list {
+  list-style: none;
+}
+
+.summary-list li {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.9rem;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.summary-list img {
+  margin-right: 0.6rem;
+}
+
+.score {
+  margin-left: auto;
+  font-weight: 700;
+}
+
+.reaction {
+  color: hsl(0, 100%, 67%);
+  background-color: hsl(0, 100%, 96%);
+}
+
+.memory {
+  color: hsl(39, 100%, 56%);
+  background-color: hsl(39, 100%, 92%);
+}
+
+.verbal {
+  color: hsl(166, 100%, 37%);
+  background-color: hsl(166, 72%, 93%);
+}
+
+.visual {
+  color: hsl(234, 85%, 45%);
+  background-color: hsl(234, 100%, 90%);
+}
+
+.continue {
+  margin-top: auto;
+  padding: 0.9rem;
+  border-radius: 30px;
+  text-align: center;
+  background-color: hsl(224, 30%, 27%);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.continue:hover {
+  background: linear-gradient(to right, hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+}
+
+@media (max-width: 600px) {
+  .container {
+    flex-direction: column;
+    width: 90%;
+    height: auto;
+  }
+
+  .result,
+  .summary {
+    width: 100%;
+  }
+
+  .result {
+    border-radius: 0 0 20px 20px;
+  }
+}
